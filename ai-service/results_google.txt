@@ -1,0 +1,7 @@
+Testing Google Images for: Chennai
+Status Code: 200
+Content Length: 89554
+Mobile Status: 200
+Mobile Content Length: 89465
+Found 0 img tags in mobile
+Found 0 high-res URLs in desktop
